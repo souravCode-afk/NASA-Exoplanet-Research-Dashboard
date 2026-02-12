@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NASA Exoplanet Query</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+
+  <h1>🌌 NASA Exoplanet Query</h1>
+
+  <div class="panel">
+    <select id="year">
+      <option value="">Select Discovery Year</option>
+    </select>
+
+    <select id="method">
+      <option value="">Select Discovery Method</option>
+    </select>
+
+    <select id="facility">
+      <option value="">Select Discovery Facility</option>
+    </select>
+
+    <button id="search">Search</button>
+    <button id="clear">Clear</button>
+  </div>
+
+  <p id="error" class="error"></p>
+
+  <table id="results">
+    <thead>
+      <tr>
+        <th>Host Name</th>
+        <th>Discovery Method</th>
+        <th>Year</th>
+        <th>Facility</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
