@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NASA Exoplanet Research Dashboard</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1>🌌 NASA Exoplanet Research Dashboard</h1>
+
+  <div class="panel">
+    <select id="year">
+      <option value="">Discovery Year</option>
+    </select>
+
+    <select id="method">
+      <option value="">Discovery Method</option>
+    </select>
+
+    <select id="facility">
+      <option value="">Discovery Facility</option>
+    </select>
+
+    <button id="search">Search</button>
+    <button id="clear">Clear</button>
+  </div>
+
+  <p id="error" class="error"></p>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="charts">
+    <div class="chart-card">
+      <canvas id="yearChart"></canvas>
+    </div>
+
+    <div class="chart-card">
+      <canvas id="radiusChart"></canvas>
+    </div>
+  </div>
+
+  <table id="results">
+    <thead>
+      <tr>
+        <th>Planet Name</th>
+        <th>Method</th>
+        <th>Year</th>
+        <th>Facility</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
